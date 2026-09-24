@@ -1,0 +1,2 @@
+Welcome to the wiki for **Level Editor's Objects**!
+This wiki will be your starting point for understanding the difference between the current object system (from now on, it will be called "COS") and the new one, built with extendability in mind ("NOS")
